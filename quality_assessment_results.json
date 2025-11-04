@@ -1,0 +1,6 @@
+{
+    "focus_blur": {
+        "laplacian_variance": 7.192324497270499,
+        "tenengrad_score": 60.92113494873047,
+        "fft_energy": 0.6753836552182747,
+        "is_sharp": 
